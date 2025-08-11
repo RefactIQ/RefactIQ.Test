@@ -1,0 +1,10 @@
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h1>Search</h1>
+<p>You searched for: @Html.Raw(ViewBag.Raw) <!-- Intentional XSS risk -->
+</p>
+<ul>
+@foreach(var r in Model){<li>@r</li>}
+</ul>

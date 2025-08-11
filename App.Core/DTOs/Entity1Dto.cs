@@ -1,0 +1,1 @@
+namespace App.Core.DTOs { public record Entity1Dto(int Id, string Name); } // [MISTAKE-061]
